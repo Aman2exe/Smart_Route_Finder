@@ -35,3 +35,5 @@ Notes:
 - Make sure city.txt and path.txt are in the same folder as main.exe
 - Paths must connect existing cities
 - Input is case-insensitive (all city names are converted to lowercase)
+
+Made as a  DSA project for learning C++ and graph algorithms.
