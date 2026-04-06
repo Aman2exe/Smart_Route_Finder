@@ -34,4 +34,5 @@ Notes:
 ------
 - Make sure city.txt and path.txt are in the same folder as main.exe
 - Paths must connect existing cities
-- Input is case-insensitive (All city names are converted to Lowercase)
+
+Final correct README content here
